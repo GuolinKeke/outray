@@ -1,4 +1,4 @@
-import { createFileRoute, Navigate } from "@tanstack/react-router";
+import { createFileRoute, Navigate, Link } from "@tanstack/react-router";
 import { authClient } from "@/lib/auth-client";
 import { FaGithub, FaGoogle } from "react-icons/fa";
 import { useState } from "react";
@@ -35,12 +35,12 @@ function RouteComponent() {
     <div className="flex min-h-screen items-center justify-center bg-[#070707] text-gray-300">
       <div className="w-full max-w-md space-y-8 p-8">
         <div className="text-center mb-12">
-          <div className="flex items-center justify-center gap-3 mb-6">
+          <Link to="/" className="flex items-center justify-center gap-3 mb-6">
             <img src="/logo.png" alt="OutRay Logo" className="w-12" />
             <p className="font-bold text-white text-2xl tracking-tight">
               OutRay
             </p>
-          </div>
+          </Link>
           <h2 className="text-3xl font-bold tracking-tight text-white">
             Welcome back
           </h2>
